@@ -86,7 +86,7 @@ Run the following commands before considering a change complete:
 ```bash
 ruff check .
 ruff format --check .
-pytest --cov=ineria_chronicles --cov-report=term-missing
+pytest --cov=rpg2d --cov-report=term-missing
 ```
 
 ## 5. Testing Conventions
