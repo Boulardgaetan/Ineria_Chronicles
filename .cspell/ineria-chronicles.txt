@@ -28,8 +28,11 @@ cutscenes
 Shurikens
 Knockback
 
-#Python
+# Python
 Pytest
 pytest
 venv
 tsvg
+
+# Technical Word
+unsubscriptions
