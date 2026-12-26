@@ -63,6 +63,8 @@ The `SequenceManager` is responsible for defining, validating, executing and mon
 
 It provides a common execution mechanism for elementary and composite commands, allowing game systems to coordinate complex operations without directly managing their execution order.
 
+A sequence can only be requested by authorized game systems through the internal SequenceManager interface. No player-facing interface or external game data may directly request the execution of arbitrary commands or sequences.
+
 ### Command Registry
 
 Elementary commands are implemented as Python classes and registered in a central command registry.
