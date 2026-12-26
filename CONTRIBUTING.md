@@ -95,7 +95,7 @@ The project uses Python and follows consistent coding practices.
 The following tools are used:
 
 | Tool | Purpose |
-|---|---|
+| --- | --- |
 | Ruff | Linting and formatting |
 | Pytest | Automated testing |
 | Pytest-cov | Test coverage |
@@ -138,7 +138,7 @@ All commit messages must follow this format:
 ### Categories
 
 | Category | Purpose |
-|---|---|
+| --- | --- |
 | `documentation` | Documentation and UML diagrams |
 | `test` | Automated tests |
 | `feature` | New functionality |
