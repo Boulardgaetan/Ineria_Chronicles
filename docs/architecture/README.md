@@ -23,7 +23,7 @@ Each module has its own documentation describing its responsibilities, internal 
 The main modules are:
 
 | Module | Responsibility |
-|---|---|
+| --- | --- |
 | Application | Application lifecycle |
 | Core | System orchestration |
 | Gameplay | Gameplay mechanics |

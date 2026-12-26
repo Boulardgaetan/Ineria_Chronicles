@@ -31,7 +31,7 @@ The project follows a modular architecture designed to keep different areas of t
 The codebase is organized around several major areas:
 
 | Module | Responsibility |
-|---|---|
+| --- | --- |
 | Application | Application lifecycle, game sessions and main loop |
 | Common | Common abstractions |
 | Core | Game management and communication between systems |
@@ -47,7 +47,7 @@ The architecture is intended to evolve alongside the project, while keeping resp
 
 ## Development Status
 
-<badge color="warning">In development</badge>
+```In development```
 
 Ineria Chronicles is currently in its initial development phase. The project is being structured before the implementation of its main gameplay systems.
 
