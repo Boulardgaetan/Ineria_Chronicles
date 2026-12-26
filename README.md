@@ -32,13 +32,15 @@ The codebase is organized around several major areas:
 
 | Module | Responsibility |
 |---|---|
+| Application | Application lifecycle, game sessions and main loop |
+| Common | Common abstractions |
 | Core | Game management and communication between systems |
 | Gameplay | Player mechanics, combat, abilities and items |
 | World | Maps, interactions, triggers and world state |
 | Narrative | Quests, dialogues and scripted sequences |
 | Hub | NPCs and hub progression |
 | Presentation | Rendering, interface and audio |
-| Infrastructure | Asset management, localization and saving |
+| Infrastructure | Asset management, localization, saving and configuration |
 | Tests | Automated testing and regression prevention |
 
 The architecture is intended to evolve alongside the project, while keeping responsibilities clearly separated.
@@ -84,6 +86,11 @@ Check code quality:
 ruff check .
 ruff format --check .
 ```
+
+## Contributing
+
+Development guidelines, architectural conventions and testing
+procedures are described in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License and Copyright
 
