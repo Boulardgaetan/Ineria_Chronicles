@@ -24,6 +24,9 @@ jobs:
       - name: Check Markdown formatting
         run: npx --yes markdownlint-cli2 "*.md" "docs/**/*.md"
 
+      - name: Check spelling
+        run: npx --yes cspell "*.md" "docs/**/*.md" --no-progress --show-suggestions
+
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:

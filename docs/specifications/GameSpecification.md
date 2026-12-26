@@ -196,7 +196,7 @@ The player also has access to ranged attacks, particularly shurikens.
 
 Shurikens have a cooldown of a few seconds, initially estimated at between two and three seconds. No resource gauge system is planned initially.
 
-Details concerning damage, enemy behaviour, abilities and balancing will be progressively defined throughout development.
+Details concerning damage, enemy behavior, abilities and balancing will be progressively defined throughout development.
 
 ## 9. Potion and Healing System
 
