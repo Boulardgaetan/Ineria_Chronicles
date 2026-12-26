@@ -1,0 +1,31 @@
+
+name: Documentation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  documentation-quality:
+    name: Documentation quality
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6.0.3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check Markdown formatting
+        run: npx --yes markdownlint-cli2 "*.md" "docs/**/*.md"
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+            args: --verbose --no-progress "./*.md" "./docs/**/*.md"
+            fail: true
