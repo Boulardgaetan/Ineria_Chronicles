@@ -1,0 +1,35 @@
+
+# Project
+Ineria
+Metroidvania
+Pygame
+PyTMX
+Tiled
+
+# Architecture
+GameSession
+GameManager
+EventBus
+SequenceManager
+WorldManager
+WorldStateManager
+SaveManager
+AssetManager
+LanguageManager
+NPC
+NPCs
+HUD
+
+# Gameplay
+Respawn
+Respawnable
+respawning
+cutscenes
+Shurikens
+Knockback
+
+#Python
+Pytest
+pytest
+venv
+tsvg

@@ -1,0 +1,23 @@
+
+{
+  "version": "0.2",
+  "language": "en-US",
+  "useGitignore": true,
+  "dictionaryDefinitions": [
+    {
+      "name": "ineria-chronicles",
+      "path": "./.cspell/ineria-chronicles.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": [
+    "en_US",
+    "softwareTerms",
+    "ineria-chronicles"
+  ],
+  "ignorePaths": [
+    ".venv/**",
+    ".git/**",
+    ".cspell/ineria-chronicles.txt"
+  ]
+}
