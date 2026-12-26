@@ -87,6 +87,11 @@ ruff check .
 ruff format --check .
 ```
 
+## Contributing
+
+Development guidelines, architectural conventions and testing
+procedures are described in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License and Copyright
 
 © 2026 — All rights reserved.

@@ -36,15 +36,34 @@ Global architectural diagrams belong in `docs/architecture/`.
 
 Development follows a documentation-first and test-driven approach.
 
-For each module, the recommended workflow is:
+Before implementing a module, four questions must be addressed:
 
-1. Define the module's responsibilities and constraints.
-2. Design its components and interfaces.
-3. Document its architecture and class relationships.
-4. Write automated tests for the expected behavior.
-5. Implement the required functionality.
-6. Run the test suite and quality checks.
-7. Update the documentation when architectural decisions change.
+1. **What should the module do? — Functional Specification**
+
+   Define the module's responsibilities, expected behavior, operating rules and constraints. Specifications are maintained in `docs/specifications/`.
+
+2. **How should the module do it? — Architectural Design**
+
+   Define the module's internal structure, components, interfaces and dependencies. Architectural documentation is maintained in `docs/architecture/`.
+
+3. **How can individual components be tested? — Unit Testing**
+
+   Define and implement tests to verify that individual components behave as expected, independently of the rest of the module. These tests are located in `tests/unit/`.
+
+4. **How can the module's overall behavior be tested? — Integration Testing**
+
+   Define and implement tests to verify that the module's components work together correctly and that the module satisfies its specifications. These tests are located in `tests/integration/`.
+
+Once these aspects have been established, implementation can begin.
+
+The development process follows these steps:
+
+1. Define the module's functional specifications.
+2. Design and document its architecture.
+3. Define and write unit and integration tests.
+4. Implement the required functionality.
+5. Run the test suite and quality checks.
+6. Update the documentation and tests whenever relevant design decisions or expected behaviors change.
 
 Implementation should satisfy the documented requirements and the associated tests.
 
@@ -93,17 +112,18 @@ pytest --cov=rpg2d --cov-report=term-missing
 
 Tests are organized according to their scope:
 
-- `unit/`: Tests individual components in isolation.
-- `integration/`: Tests interactions between multiple components.
+- `unit/`: Tests individual classes and components independently.
+- `integration/`: Tests interactions between components and verifies the overall behavior of a module.
 - Additional test categories may be introduced when justified.
 
 ### Testing Guidelines
 
-- Each module should have tests covering its main responsibilities.
+- Each component should have tests covering its main responsibilities.
 - Tests should cover normal behavior, edge cases and expected failures.
 - Tests should be deterministic and independent whenever possible.
 - External dependencies should be isolated or mocked when appropriate.
 - Regression tests should be added when fixing bugs.
+- Integration tests should verify that components collaborate correctly and that module-level requirements are satisfied.
 
 Test names should clearly describe the behavior being verified.
 
